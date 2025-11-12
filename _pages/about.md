@@ -35,12 +35,12 @@ I did my undergraduate degree at Trinity College Dublin from 2017-21, with a yea
 - 19th Jun 2023, [Topics in Complex Dynamics](https://www.gsd.uab.cat/tcd2023/), Universitat de Barcelona
 
 ## Upcoming and Recent Travel
+- Jul 2026, [Complex Dynamics: Interactions and Influences](https://www.newton.ac.uk/event/cdi/), Isaac Newton Institute
 - May 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
 - Jan 2026, [Junior Geometry Seminar](https://talks.cam.ac.uk/show/index/48314), University of Cambridge
 - Nov 2025, [Geometry Seminar](https://www.thibaultpoiret.com/st-andrews-geometry-seminar), University of St Andrews
 - Nov 2025, [Combinatorial Algebraic Geometry Seminar](https://sites.google.com/view/tropical-geometric-comb/home/?authuser=1), Queen Mary University of London
-- Aug 2025, [Transcendental Thurston Theory Workshop](https://sites.google.com/view/ttt-2025/talk-schedule?authuser=1), University of Manchester
-- Jul 2025, [Summer Research Institute in Algebraic Geometry](https://sites.google.com/view/2025summerinstitute?authuser=1), Colorado State University
+- Nov 2025, [Research in the UK outreach event](https://www.dpmms.cam.ac.uk/~jln35/researchinuk2025/university/), University of Cambridge
 
 ## Teaching
 - 2024-25: [First-year undergraduate supervisor](https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/general-information/supervision/)
