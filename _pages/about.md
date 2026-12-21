@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a final-year PhD student at the University of Warwick interested in **algebraic geometry**, **complex dynamics** and **topology**, and in particular Hurwitz spaces, Thurston maps and tropical geometry. My supervisor is [Rohini Ramadas](https://sites.google.com/view/rohini-ramadas/home?authuser=1). I am an organiser for the [Dynamics and Group Geometry Early Researchers (DAGGER)](https://warwick.ac.uk/fac/sci/maths/research/events/seminars/areas/dagger/) seminar at Warwick.     
+I am a Postdoctoral Assistant Professor at the University of Michigan interested in **algebraic geometry**, **complex dynamics** and **topology**, and in particular Hurwitz spaces, Thurston maps and tropical geometry. I completed my PhD in August 2026 at the University of Warwick under the supervision of [Rohini Ramadas](https://sites.google.com/view/rohini-ramadas/home?authuser=1).
 
 ## Background
 I did my undergraduate degree at Trinity College Dublin from 2017-21, with a year abroad at UCLA, and afterwards studied on the Part III Master's programme at the University of Cambridge. Here's my [CV](/files/Darragh Glynn CV.pdf).
@@ -16,7 +16,7 @@ I did my undergraduate degree at Trinity College Dublin from 2017-21, with a yea
 1. [Boundary stratifications of Hurwitz spaces](https://arxiv.org/abs/2503.05688), submitted.
 
 ## Invited Talks
-- May 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
+- 11th Jun 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
 - 23rd Jan 2026, [Junior Geometry Seminar](https://talks.cam.ac.uk/show/index/48314), University of Cambridge
 - 28th Nov 2025, [Geometry Seminar](https://www.thibaultpoiret.com/st-andrews-geometry-seminar), University of St Andrews
 - 18th Nov 2025, [Combinatorial Algebraic Geometry Seminar](https://sites.google.com/view/tropical-geometric-comb/home/?authuser=1), Queen Mary University of London
@@ -27,6 +27,7 @@ I did my undergraduate degree at Trinity College Dublin from 2017-21, with a yea
 - 14th Jun 2024, [Junior Geometry Seminar](https://talks.cam.ac.uk/show/index/48314), University of Cambridge
 
 ## Contributed Talks
+- 16th Nov 2026, [Complex Analysis, Dynamics and Geometry Seminar](https://lsa.umich.edu/math/seminars/seminars-and-colloquia/complex-analysis-dynamics-geometry.html#view=week), University of Michigan
 - 28th Aug 2025, [Transcendental Thurston Theory Workshop](https://sites.google.com/view/ttt-2025/talk-schedule?authuser=1), University of Manchester
 - 20th Jun 2025, [GAeL XXXII](https://sites.google.com/view/gaelxxxii/home?authuser=1), IMT Toulouse
 - 3rd Jun 2025, [Topics in Complex Dynamics](https://www.ub.edu/dynsys/tcd2025/), Universitat de Barcelona
@@ -35,14 +36,16 @@ I did my undergraduate degree at Trinity College Dublin from 2017-21, with a yea
 - 19th Jun 2023, [Topics in Complex Dynamics](https://www.gsd.uab.cat/tcd2023/), Universitat de Barcelona
 
 ## Upcoming and Recent Travel
+- Mar 2027, [Fragment Seminar](https://sites.google.com/view/fragmentseminar/), Colorado State University
+- Mar 2026, [TroLocSym](https://sites.google.com/view/trolocsym/home?authuser=1), Bielefeld University
+- Apr 2026, [Geometry of Curves and Moduli](https://sites.google.com/view/moduli-curves-st-andrews?authuser=1), University of St Andrews
+- May 2026, [Cornell Topology Festival](https://e.math.cornell.edu/sites/topology/2026/index_2026.php), Cornell University
+- Jun 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
+- Jun 2026, [Geometry of Severi Varieties and Hurwitz Spaces](https://sites.google.com/view/cortona-2026/home?authuser=1), Cortona, Italy
 - Jul 2026, [Complex Dynamics: Interactions and Influences](https://www.newton.ac.uk/event/cdi/), Isaac Newton Institute
-- May 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
-- Jan 2026, [Junior Geometry Seminar](https://talks.cam.ac.uk/show/index/48314), University of Cambridge
-- Nov 2025, [Geometry Seminar](https://www.thibaultpoiret.com/st-andrews-geometry-seminar), University of St Andrews
-- Nov 2025, [Combinatorial Algebraic Geometry Seminar](https://sites.google.com/view/tropical-geometric-comb/home/?authuser=1), Queen Mary University of London
-- Nov 2025, [Research in the UK outreach event](https://www.dpmms.cam.ac.uk/~jln35/researchinuk2025/university/), University of Cambridge
 
 ## Teaching
+- Fall 2026: Math 115 (Calculus I)
 - 2024-25: [First-year undergraduate supervisor](https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/general-information/supervision/)
 - Summer 2024: Mentor for the [Summer Research Programme for Undergraduates from Underrepresented Groups](https://sites.google.com/view/warwicksummermathresearch/home?authuser=1)
 - 2023-24: [First-year undergraduate supervisor](https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/general-information/supervision/)
