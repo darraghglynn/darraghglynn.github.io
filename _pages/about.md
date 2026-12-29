@@ -10,7 +10,7 @@ redirect_from:
 I am a Postdoctoral Assistant Professor at the University of Michigan interested in **algebraic geometry**, **complex dynamics** and **topology**, and in particular Hurwitz spaces, Thurston maps and tropical geometry. I completed my PhD in August 2026 at the University of Warwick under the supervision of [Rohini Ramadas](https://sites.google.com/view/rohini-ramadas/home?authuser=1).
 
 ## Background
-I did my undergraduate degree at Trinity College Dublin from 2017-21, with a year abroad at UCLA, and afterwards studied on the Part III Master's programme at the University of Cambridge. Here's my [CV](/files/Darragh Glynn CV.pdf).
+I did my undergraduate degree at Trinity College Dublin from 2017-21, with a year abroad at UCLA, and afterwards studied on the Part III Master's programme at the University of Cambridge. 
 
 ## Research
 1. [Boundary stratifications of Hurwitz spaces](https://arxiv.org/abs/2503.05688), submitted.
