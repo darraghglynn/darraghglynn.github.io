@@ -14,6 +14,7 @@ I did my undergraduate degree at Trinity College Dublin from 2017-21, with a yea
 
 ## Research
 1. [Boundary stratifications of Hurwitz spaces](https://arxiv.org/abs/2503.05688), submitted.
+2. [Boundary stratifications of Hurwitz spaces with arbitrary target genus](https://arxiv.org/abs/2612.50660)
 
 ## Invited Talks
 - 11th Jun 2026, [Algebraic Geometry Seminar](https://www.dm-seminarialggeo.unito.it/eventi?page=1), University of Turin
